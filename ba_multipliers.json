@@ -1,0 +1,24 @@
+{
+  "baseline_2026_27": {
+    "gsdp_cr": 5408594.0,
+    "total_expenditure_cr": 769467.0,
+    "revenue_deficit_cr": 40552.0,
+    "fiscal_deficit_cr": 150491.0,
+    "total_debt_cr": 1102000.0,
+    "capital_outlay_cr": 97498.0,
+    "ladaki_bahin_cr": 26500.0,
+    "farm_debt_waiver_cr": 35000.0,
+    "power_subsidy_cr": 21500.0,
+    "inr_usd_rate": 85.0,
+    "target_2030_usd_trillion_in_cr": 8500000.0
+  },
+  "multipliers": {
+    "capex_multiplier": 2.15,
+    "subsidy_multiplier": 0.52,
+    "net_gsdp_gain_per_1000cr_shift": 1630.0,
+    "capex_elasticity_ols": 0.1075,
+    "model_r_squared": 0.9847,
+    "frbm_fiscal_deficit_limit_pct": 3.0,
+    "frbm_debt_limit_pct": 20.0
+  }
+}
